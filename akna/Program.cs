@@ -38,9 +38,9 @@
             byte magassag;
             do
             {
-                Console.WriteLine("Add meg a pálya szélességét(1-70)");
+                Console.WriteLine("Add meg a pálya szélességét(5-70)");
                 szelesseg = byte.Parse(Console.ReadLine());
-                Console.WriteLine("Add meg a pálya magasságát(1-20)");
+                Console.WriteLine("Add meg a pálya magasságát(5-20)");
                 magassag = byte.Parse(Console.ReadLine());
                 if (magassag * szelesseg < 10)
                 {
